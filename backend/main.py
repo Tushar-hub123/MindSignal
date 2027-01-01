@@ -5,7 +5,13 @@ from pydantic import BaseModel, Field
 from typing import Literal
 from fastapi.middleware.cors import CORSMiddleware
 
-model = joblib.load('Mental_Health_Model.pkl')
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+
+model_path = BASE_DIR / "Mental_Health_Model.pkl"
+
+model = joblib.load(model_path)
 top_countries = ['Other','India','USA','Canada','Australia','UK','Germany','Mexico','Turkey','France']
 
 app = FastAPI()
