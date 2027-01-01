@@ -123,10 +123,6 @@ export default function Home() {
                 <p>{f.a}</p>
               </details>
             ))}
-            <p className="support">
-              Struggling right now? In India, you can call Tele-MANAS free on{" "}
-              <a href="tel:14416">14416</a>.
-            </p>
           </div>
         </section>
 

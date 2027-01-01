@@ -5,17 +5,17 @@ import "./Predict.css";
 
 const initialData = {
   age: "",
-  gender: "",
-  country: "",
-  academic_level: "",
-  most_used_platform: "",
-  purpose_of_use: "",
+  gender: "Male",
+  country: "India",
+  academic_level: "Undergraduate",
+  most_used_platform: "Instagram",
+  purpose_of_use: "Entertainment",
   avg_daily_usage_hours: "",
   daily_unlocks: "",
   study_hours: "",
   physical_activity_hours: "",
   sleep_hours_per_night: "",
-  stress_level: ""
+  stress_level: "Medium"
 };
 
 const fields = [
