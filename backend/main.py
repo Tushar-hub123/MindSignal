@@ -9,9 +9,9 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent
 
-model_path = BASE_DIR / "Mental_Health_Model.pkl"
+MODEL_PATH = BASE_DIR / "Mental_Health_Model.pkl"
 
-model = joblib.load(model_path)
+model = joblib.load(MODEL_PATH)
 top_countries = ['Other','India','USA','Canada','Australia','UK','Germany','Mexico','Turkey','France']
 
 app = FastAPI()
