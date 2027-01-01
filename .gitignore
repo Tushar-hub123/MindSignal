@@ -1,0 +1,16 @@
+mental health score predictor/
+│
+├── frontend/
+│   ├── src/
+│   ├── public/
+│   ├── package.json
+│   ├── package-lock.json
+│   └── .gitignore
+│
+├── backend/
+│   ├── main.py
+│   ├── Mental_Health_Model.pkl
+│   ├── requirements.txt
+│   └── .gitignore
+│
+└── .gitignore
